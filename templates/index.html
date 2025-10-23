@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive PDF Voice Reader</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+
+
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Interactive PDF Voice Reader</h1>
+      <p class="sub">Upload PDF → Search keyword → Play with animated UI</p>
+    </header>
+
+    <section class="uploader">
+      <input id="pdfInput" type="file" accept="application/pdf" />
+      <button id="uploadBtn" class="btn">Upload & Parse</button>
+      <input id="keyword" type="text" placeholder="Enter keyword to start from (optional)" />
+      <div class="controls">
+        <button id="playBtn" class="btn primary">▶ Play</button>
+        <button id="pauseBtn" class="btn">⏸ Pause</button>
+        <button id="resumeBtn" class="btn">⏯ Resume</button>
+        <button id="stopBtn" class="btn danger">⏹ Stop</button>
+      </div>
+      <div id="status" class="status">No file uploaded</div>
+    </section>
+
+    <main id="pages" class="pages-grid"></main>
+
+    <footer class="footer">
+      <small>Made with ♥ — Demo-ready for project submission</small>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

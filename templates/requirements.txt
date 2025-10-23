@@ -1,0 +1,10 @@
+Flask
+pyttsx3
+PyPDF2
+SpeechRecognition
+pyaudio
+opencv-python
+pytesseract
+Pillow
+requests
+beautifulsoup4
